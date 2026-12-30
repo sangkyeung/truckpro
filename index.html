@@ -166,14 +166,14 @@
   <div class="hero">
     <div class="hero-top">
       <div class="brand">🚚 트럭파는김프로 <span>1톤 화물차 스마트 매입 시스템</span></div>
-      <button class="btn-reset" onclick="resetAll()">초기화</button>
+      <button type="button" class="btn-reset" onclick="resetAll()">초기화</button>
     </div>
     <div class="price-label">트럭파는김프로 최종 매입 제시가</div>
     <div class="price-row">
       <div class="final-price" id="finalPrice">0만 원</div>
       <div class="nego-group">
-        <button class="btn-nego" onclick="adjNego(-10)">-10만</button>
-        <button class="btn-nego" onclick="adjNego(10)">+10만</button>
+        <button type="button" class="btn-nego" onclick="adjNego(-10)">-10만</button>
+        <button type="button" class="btn-nego" onclick="adjNego(10)">+10만</button>
       </div>
     </div>
     <div class="status-hint" id="statusHint">차종 · 차형 · 연식 · 주행거리를 모두 선택하면 매입가가 산출됩니다.</div>
@@ -185,4 +185,3 @@
         <label>차종</label>
         <div class="seg" id="modelSeg">
           <button type="button" onclick="setModel('포터2', this)">포터2</button>
-          <button type="button" onclick="setModel('봉고3', this)">봉고3</button>

@@ -26,17 +26,14 @@
     font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
     display: flex; justify-content: center;
   }
-  .app {
-    width: 100%; max-width: 440px; min-height: 100vh; padding: 12px 14px 40px;
-  }
-  /* 헤더 & 제시가 카드 */
+  .app { width: 100%; max-width: 440px; min-height: 100vh; padding: 12px 14px 44px; }
   .hero {
     background: var(--purple-grad); border-radius: 18px; padding: 16px;
     box-shadow: 0 8px 24px rgba(124, 58, 237, 0.35); margin-bottom: 12px;
   }
   .hero-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
-  .brand { font-size: 15px; font-weight: 800; letter-spacing: -0.3px; color: #ede9fe; }
-  .brand span { font-size: 11px; font-weight: 500; opacity: 0.85; display: block; }
+  .brand { font-size: 16px; font-weight: 800; color: #ede9fe; }
+  .brand span { font-size: 11px; font-weight: 500; opacity: 0.85; display: block; margin-top: 2px; }
   .btn-reset {
     background: rgba(255,255,255,0.18); border: 1px solid rgba(255,255,255,0.25);
     color: #fff; font-size: 12px; font-weight: 700; padding: 6px 11px; border-radius: 10px; cursor: pointer;
@@ -50,8 +47,6 @@
     color: #fff; font-size: 12px; font-weight: 700; padding: 6px 10px; border-radius: 8px; cursor: pointer;
   }
   .status-hint { font-size: 11px; color: #fde68a; margin-top: 6px; }
-
-  /* 카드 공통 */
   .card {
     background: var(--card); border: 1px solid var(--card-border);
     border-radius: 16px; padding: 14px; margin-bottom: 12px;
@@ -61,7 +56,7 @@
   .seg { display: flex; background: #120c1f; border-radius: 10px; padding: 3px; border: 1px solid var(--card-border); }
   .seg button {
     flex: 1; background: transparent; border: none; color: var(--text-dim);
-    padding: 7px 0; font-size: 13px; font-weight: 700; border-radius: 8px; cursor: pointer;
+    padding: 7px 0; font-size: 12px; font-weight: 700; border-radius: 8px; cursor: pointer;
   }
   .seg button.active { background: var(--purple-main); color: #fff; }
   select, input[type="number"], input[type="text"] {
@@ -71,48 +66,37 @@
   .km-wrap { position: relative; }
   .km-wrap input { padding-right: 36px; text-align: right; font-size: 15px; }
   .km-unit { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); font-size: 12px; color: var(--text-dim); }
-
-  /* 아코디언 헤더 */
-  .acc-head {
-    display: flex; justify-content: space-between; align-items: center; cursor: pointer;
-  }
+  .acc-head { display: flex; justify-content: space-between; align-items: center; cursor: pointer; }
   .acc-title { font-size: 13px; font-weight: 700; display: flex; align-items: center; gap: 6px; }
   .badge { background: rgba(124,58,237,0.3); color: var(--purple-light); font-size: 11px; padding: 2px 8px; border-radius: 99px; }
   .acc-btn {
     background: #271b3d; border: 1px solid var(--card-border); color: #ddd6fe;
     font-size: 11px; padding: 5px 10px; border-radius: 8px; font-weight: 600;
   }
-
-  /* 전개도 도면 */
   .diagram-box {
     margin-top: 12px; background: #120c1f; border: 1px solid var(--card-border);
     border-radius: 12px; padding: 10px;
   }
   .diag-top-labels { display: flex; justify-content: space-between; font-size: 10px; color: var(--purple-light); margin-bottom: 6px; font-weight: 700; }
-  .truck-grid {
-    display: grid; grid-template-columns: 38% 62%; gap: 6px;
-  }
+  .truck-grid { display: grid; grid-template-columns: 39% 61%; gap: 6px; }
   .cab-grid {
     display: grid; grid-template-columns: 1fr 1fr; gap: 5px;
     border: 1.5px solid #4c1d95; border-radius: 10px; padding: 6px; background: rgba(76,29,149,0.12);
   }
   .cargo-grid {
-    display: grid; grid-template-columns: 1fr 34px; gap: 5px;
+    display: grid; grid-template-columns: 1fr 38px; gap: 5px;
     border: 1.5px solid #4c1d95; border-radius: 10px; padding: 6px; background: rgba(76,29,149,0.12);
   }
   .cargo-main { display: flex; flex-direction: column; gap: 5px; }
   .part-btn {
     background: #1e1533; border: 1px solid #3b2860; color: #e2e8f0;
     border-radius: 8px; padding: 8px 4px; font-size: 11px; font-weight: 700;
-    text-align: center; cursor: pointer; transition: 0.15s; line-height: 1.25;
+    text-align: center; cursor: pointer; line-height: 1.25;
   }
   .part-btn small { display: block; font-size: 10px; color: var(--text-dim); font-weight: 500; margin-top: 2px; }
-  .part-btn.selected {
-    background: rgba(244, 63, 94, 0.25); border-color: var(--danger); color: #fff;
-  }
+  .part-btn.selected { background: rgba(244, 63, 94, 0.25); border-color: var(--danger); color: #fff; }
   .part-btn.selected small { color: #fda4af; }
   .frame-btn { width: 100%; margin-top: 6px; }
-
   .extra-chips { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 10px; }
   .chip-btn {
     background: #120c1f; border: 1px solid var(--card-border); color: #cbd5e1;
@@ -121,8 +105,6 @@
   }
   .chip-btn.selected { background: rgba(244,63,94,0.22); border-color: var(--danger); color: #fff; }
   .chip-btn span:last-child { color: #fda4af; font-size: 11px; }
-
-  /* 고객 전송 액션 버튼 */
   .action-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
   .btn-primary {
     background: var(--purple-main); border: none; color: #fff; padding: 13px;
@@ -132,8 +114,6 @@
     background: #271b3d; border: 1px solid var(--purple-main); color: #ede9fe;
     padding: 13px; border-radius: 12px; font-size: 13px; font-weight: 800; cursor: pointer;
   }
-
-  /* 구비서류함 */
   .doc-tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; margin: 10px 0; }
   .doc-tabs button {
     background: #120c1f; border: 1px solid var(--card-border); color: var(--text-dim);
@@ -141,21 +121,17 @@
   }
   .doc-tabs button.active { background: var(--purple-main); color: #fff; border-color: var(--purple-main); }
   .doc-list { margin: 0; padding-left: 18px; font-size: 12px; line-height: 1.7; color: #e2e8f0; }
-
-  /* 아이폰 밀어서 잠금해제 */
   .slider-track {
     position: relative; height: 52px; background: #160e26; border: 1px solid var(--card-border);
     border-radius: 26px; overflow: hidden; display: flex; align-items: center; justify-content: center;
     user-select: none; margin-top: 8px;
   }
-  .slider-text { font-size: 13px; font-weight: 700; color: var(--purple-light); pointer-events: none; letter-spacing: 0.5px; }
+  .slider-text { font-size: 13px; font-weight: 700; color: var(--purple-light); pointer-events: none; }
   .slider-thumb {
     position: absolute; left: 4px; top: 4px; width: 44px; height: 44px;
     background: var(--purple-grad); border-radius: 50%; display: flex; align-items: center; justify-content: center;
     color: #fff; font-weight: 900; font-size: 18px; cursor: grab; box-shadow: 0 2px 10px rgba(0,0,0,0.5);
   }
-
-  /* 딜러 비밀 모드 패널 */
   .dealer-panel {
     display: none; background: #160e26; border: 1.5px solid var(--purple-main);
     border-radius: 16px; padding: 14px; margin-top: 12px;
@@ -169,10 +145,8 @@
   }
   .comp-card b { display: block; color: #fff; font-size: 12px; margin-bottom: 3px; }
   .comp-card .c-price { color: var(--accent); font-weight: 800; font-size: 13px; margin-top: 4px; }
-
-  /* 모달 */
   .modal-bg {
-    display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.82);
+    display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.85);
     z-index: 999; align-items: center; justify-content: center; padding: 16px;
   }
   .modal-bg.open { display: flex; }
@@ -189,7 +163,6 @@
 </head>
 <body>
 <div class="app">
-  <!-- 상단 헤더 & 제시가 -->
   <div class="hero">
     <div class="hero-top">
       <div class="brand">🚚 트럭파는김프로 <span>1톤 화물차 스마트 매입 시스템</span></div>
@@ -206,5 +179,10 @@
     <div class="status-hint" id="statusHint">차종 · 차형 · 연식 · 주행거리를 모두 선택하면 매입가가 산출됩니다.</div>
   </div>
 
-  <!-- 제원 선택 -->
   <div class="card">
+    <div class="grid-2">
+      <div class="field">
+        <label>차종</label>
+        <div class="seg" id="modelSeg">
+          <button type="button" onclick="setModel('포터2', this)">포터2</button>
+          <button type="button" onclick="setModel('봉고3', this)">봉고3</button>
